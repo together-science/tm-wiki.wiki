@@ -1,0 +1,1 @@
+The home page of together.math is at https://math.together.science
