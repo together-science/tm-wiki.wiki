@@ -11,24 +11,24 @@
 * Settings in the home page
 * Signing out
 
-* Editing a document
-> Sections and lines
-> The menu bar
-> Headings, text and math
-> Keyboard shortcuts
+## Editing a document
+* Sections and lines
+* The menu bar
+* Headings, text and math
+* Keyboard shortcuts
 
-* Writing and editing math
-> The structure of a math line
-> Left, relation and right fields
-> Labels, logic and comments
-> Navigating with Tab and Enter
+## Writing and editing math
+* The structure of a math line
+* Left, relation and right fields
+* Labels, logic and comments
+* Navigating with Tab and Enter
 
-* Automatic math verification
-> Checking equations and other relations
-> Assumptions and systems of assumptions
-> Limits of verification
+## Automatic math verification
+* Checking equations and other relations
+* Assumptions and systems of assumptions
+* Limits of verification
 
-* Specific math topics
-> Problems with multiple solutions
-> Calculus
-> Linear Algebra
+## Specific math topics
+* Problems with multiple solutions
+* Calculus
+* Linear Algebra
