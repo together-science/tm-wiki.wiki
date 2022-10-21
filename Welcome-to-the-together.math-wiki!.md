@@ -1,6 +1,7 @@
 Here are topics you can learn about in this wiki:
 
-## Home page
+## Navigating the home page
+* Signing in
 * Recent documents, templates and examples
 * Opening a document
 * Creating a new document
