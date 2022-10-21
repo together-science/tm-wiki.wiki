@@ -1,6 +1,13 @@
 # Welcome to the together.math wiki!
 
-Here are topics you can learn about in this wiki:
+together.math is an online editor that:
+* Makes is easy to write up your math problems and show your work, beautifully
+* Helps you with instant correctness feedback
+* Lets you collaborate live on your work with friends
+* Has an easy way to submit your homework to your instructor
+* Makes work for instructors easier with tools for sending, receiving, and grading assignments
+
+Here are the specific topics you can learn about in this wiki:
 
 ## Navigating the home page
 * Signing in
