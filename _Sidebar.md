@@ -1,5 +1,5 @@
-* Navigating the home page
-* Editing a document
-* Writing and editing math
-* Automatic math verification
-* Specific math topics
+* [Navigating the home page](Navigating-the-home-page)
+* [Editing a document](Editing-a-document)
+* [Writing and editing math](Writing-and-editing-math)
+* [Automatic math verification](Automatic-math-verification)
+* [Specific math topics](Specific-math-topics)
