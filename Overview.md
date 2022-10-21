@@ -1,15 +1,15 @@
 # Overview of together.math
 
-* Home page
-** Recent documents, templates and examples
-> Opening a document
-> Creating a new document
-> Importing a document
-> Receiving a link to a shared document
-> Receiving a template document
-> Presenting a document
-> Settings in the home page
-> Signing out
+## Home page
+* Recent documents, templates and examples
+* Opening a document
+* Creating a new document
+* Importing a document
+* Receiving a link to a shared document
+* Receiving a template document
+* Presenting a document
+* Settings in the home page
+* Signing out
 
 * Editing a document
 > Sections and lines
