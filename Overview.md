@@ -1,7 +1,7 @@
 # Overview of together.math
 
 * Home page
-> Recent documents, templates and examples
+** Recent documents, templates and examples
 > Opening a document
 > Creating a new document
 > Importing a document
