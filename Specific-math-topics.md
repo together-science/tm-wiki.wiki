@@ -10,6 +10,8 @@ A lot of math can be written together.math, and a lot of it verified. But you ne
 
 ## Linear Algebra
 
-* to makr a variable as a vector (with an arrow above it), type "vec." before the variable name (no space after it). Example: Type "vec.a" to produce $\overrightarrow{a}$.
+* To mark a variable as a vector (with an arrow above it), type "vec." before the variable name (no space after it). Example: Type "vec.a" to produce $\overrightarrow{a}$.
+* To type a literal vector, 
+* To enter a literal matrix, 
 
 ## Problems with multiple solutions
