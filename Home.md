@@ -1,6 +1,6 @@
 # Welcome to the together.math wiki!
 
-together.math is an online editor that:
+together.math (pronounced "together math") is an online editor that:
 * Makes is easy to write up your math problems and show your work, beautifully
 * Helps you with instant correctness feedback
 * Lets you collaborate live on your work with friends
