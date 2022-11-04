@@ -4,7 +4,7 @@ The home page of together.math is at [https://math.together.science](https://mat
 
 together.math lets you edit math documents – and store them for you. That’s why you need to be signed into the system with an id. You can use your Google or Microsoft id to sign in, or create an account with together.math if you don’t have one of those. We also offer options to sign in with just your email address or phone number, or use the system as a guest. Guest sign-ins are for trying out together.math. There are restrictions on guest accounts, and it is a good idea to sign in with a real account once you determine that you want to keep using our product. 
 
-Specifically, the guest account cannot do the following:
+Specifically, a guest account has the following restrictions:
  - No sharing, printing, submissions, generating template links
  - Only one document will be in your collection
  - After 3 days, we will prompt you to upgrade to a real account
@@ -37,13 +37,23 @@ We have some limited support for importing Mathematical documents in PDF form. I
 
 ## Receiving a link to a shared document
 
-together.math supports live cooperation on documents, in a manner similar to Google Docs. 
+together.math supports live cooperation on documents, in a manner similar to Google Docs. To collaborate on a document, get a key from the owner of the document, then go to "Receive document" in the home screen menu and paste in the key. The document tile that will appear in your "Recent" collection is a link to the owner's original document. You can edit it, and see their edits, but deleting the document will only remove your link. Guests cannot collaborate on documents.
+
+## Sharing a document with another user
+
+To invite another user to collaborate, click on a document in your "Recent" collection, then select "Share" from the tile menu. A sharing key will be copied to your clipboard. Share this key with another user in any way you wish (you can email it, write it down, give it to their parents, etc.). Sharing keys are single-use - if you wish to share a document with multiple users, you will need to generate multiple sharing keys, one at a time.
+
+See above for instructions on how to receive a shared document. Guest users cannot share documents.
 
 ## Receiving a template document
 
+together.math also supports receiving template documents, starting points for your own work. A good example is a teacher assigning homework to a class of students. You can receive a template document through the "Receive document" menu item if you received a key, or simply put the link in your browser or click it, if you received it in link form. 
+
 ## Presenting a document
 
-## Settings in the home page
+together.math has a simple mechanism to help you present a document. Choose "Present" from the document tile menu (three dots), and the document will be opened in "Presentation mode". In this mode, you uncover the document line by line by pressing the space bar. Press "Esc" or choose "Stop presenting" from the menu in order to exit the presentation. 
 
 ## Signing out
+
+To sign out of together.math, simply click the round account button in the upper right of the screen and choose "Sign out". You will be returned to the sign-in screen.
 
