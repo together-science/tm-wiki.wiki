@@ -120,6 +120,5 @@
 * psi: (6894757/1000)*kg*m^(-1)*s^(-2)
 * rad: 1 (radian)
 * s: S.I. base unit second
-* sigma: (1/10000000000000000000)*m^2
 * sr: 1 (steradian)
 * yd: (1143/1250)*m
