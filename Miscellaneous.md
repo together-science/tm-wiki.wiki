@@ -1,7 +1,12 @@
 <a name="units"></a> 
 ## Units included in together.math
 
-* A: S.I. base unit Ampere
+### S.I. Base units
+* A: Ampere
+* K: Kelvin
+* cd: candela
+
+## Derived units
 * Bq: $\frac1s$ (Becquerel)
 * C: $1 A*s$ (Coulomb)
 * F: $1 \frac{A^2}{kg * m^2 * s^4}$ (Farad)
@@ -15,7 +20,6 @@
 * H: A^(-2)*kg*m^2*s^(-2)
 * Hz: s^(-1)
 * J: kg*m^2*s^(-2)
-* K: S.I. base unit Kelvin
 * L: (1/1000)*m^3
 * MHz: 1000000*s^(-1)
 * MJ: 1000000*kg*m^2*s^(-2)
@@ -41,7 +45,6 @@
 * am: 0 // todo: fix
 * au: 149597870700*m
 * bar: 100000*kg*m^(-1)*s^(-2)
-* cd: S.I. base unit candela
 * cm: (1/100)*m
 * degC: K
 * eV: (801088317/5000000000000000000000000000)*kg*m^2*s^(-2)
