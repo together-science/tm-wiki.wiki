@@ -3,3 +3,4 @@
 * [Writing and editing math](Writing-and-editing-math)
 * [Automatic math verification](Automatic-math-verification)
 * [Specific math topics](Specific-math-topics)
+* [Misc](Miscellaneous)
