@@ -1,6 +1,7 @@
 <a name="units"></a> 
 ## Units included in together.math
 
+<p style="font-size: 4em">
 * A: S.I. base unit Ampere
 * Bq: $\frac1s$ (Becquerel)
 * C: $1 A*s$ (Coulomb)
@@ -122,3 +123,4 @@
 * s: S.I. base unit second
 * sr: 1 (steradian)
 * yd: (1143/1250)*m
+</p>
