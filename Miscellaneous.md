@@ -4,7 +4,7 @@
 * A: S.I. base unit Ampere
 * Bq: $s^{-1}$
 * C: A*s
-* F: $\frac{A^2}{kg*m^2*s^4}$
+* F: $A^2/kg*m^2*s^4$
 * GHz: 1000000000*s^(-1)
 * GJ: 1000000000*kg*m^2*s^(-2)
 * GOhm: 1000000000*A^(-2)*kg*m^2*s^(-3)
