@@ -2,7 +2,7 @@
 ## Units included in together.math
 
 * A: S.I. base unit Ampere
-* Bq: $1 s^{-1}$ (Becquerel)
+* Bq: $\frac1s$ (Becquerel)
 * C: $1 A*s$ (Coulomb)
 * F: $1 \frac{A^2}{kg * m^2 * s^4}$ (Farad)
 * GHz: 1000000000*s^(-1)
