@@ -9,12 +9,13 @@ together.math can give you instant feedback on your work with automatic verifica
 
 ## Assumptions:
 
-In most homework tasks, you are given a problem statement. This typically contains "assumptions" that you are to use to do the rest of the work. For example, the problem "If Bill is 160 cm tall and Mary is 2 cm taller, what is the sum of their heights?" has the assumptions:
+In most homework tasks, you are given a problem statement. This typically contains "assumptions" that you are to use to do the rest of the work. For example, the problem "If Bill is 160 cm tall and Mary is 2 cm taller, what is the sum of their heights in cm?" has the assumptions:
 
 $$
 \\begin{align}
-h_{Bill} &= 160 cm&\quad (*1) \\
-h_{Mary} &= {h_Bill} + 2 cm&\quad (*2)
+h_{Bill} &= 160&\quad (*1) \\
+h_{Mary} &= h_{Bill} + 2&\quad (*2) \\
+x &=h_{Mary} + h_{Bill} &\quad (*3)
 \\end{align}
 $$
 
@@ -23,6 +24,19 @@ This is of course only one possibility for naming the variables and setting up t
 When assumptions are present in a section, together.math solves the problem for all variables involved (in this example, $h_Bill$ and $h_Mary$) and then uses those solutions to see whether any other math is consistent with them. For example, if you were to write
 
 $$
-h_Mary = h_Bill + 2 cm
+x = 2 * h_{Bill} + 2
 $$
 
+together.math will substitute the values it figured out for $h_{Bill}$ ($160 cm$) and $x$ ($322 cm$) and conclude that $322 = 2*160 + 2$ is true. 
+
+## Global assumptions
+
+Sometimes, problems have many questions attached. Perhaps some variables and their values are stated for a whole problem set. You can make these **global** assumptions by marking them with a double asterisk in parentheses like (**1), in the comment field. They will be used in every section. 
+
+# Declaring variables
+
+Problems can get very complicated when constants are involved - variables that together.math is not supposed to solve, but leave alone. When together.math thinks it has to solve two equations for nine variables, it might very well go into a tailspin in the attempt. That's when it is important to declare what variables should be solved for. Use the "variables:" syntax for this purpose: 
+
+$$
+variables: x,y
+$$
