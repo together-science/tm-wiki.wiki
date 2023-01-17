@@ -29,7 +29,6 @@ Here are the specific topics you can learn about in this wiki:
 
 ## Writing and editing math
 * The structure of a math line
-* Left, relation and right fields
 * Labels, logic and comments
 * Navigating with Tab and Enter
 
