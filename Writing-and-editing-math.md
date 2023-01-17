@@ -17,3 +17,7 @@ together.math can write and display lots of math. It can also verify a certain a
 In instant feedback mode:
 * When together.math doesn't understand the math you put in, it will put an orange border around the line. If your math was valid and you want the border to go away, write "(nc)" for "no checks" in the comment field. 
 * When together.math thinks your math was understandable, but incorrect as far as it can tell, it will put a red border around the math line. If your math was correct and you want the border to go away, write "(nc)" for "no checks" in the comment field. See the first math line in the welcome document for an example. 
+
+## Physical units
+
+together.math knows all SI and many useful imperial units, such as "m" or "kg". To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page.
