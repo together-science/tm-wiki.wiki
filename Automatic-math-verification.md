@@ -33,7 +33,7 @@ together.math will substitute the values it figured out for $h_{Bill}$ ( $160$ )
 
 Sometimes, problems have many questions attached. Perhaps some variables and their values are stated for a whole problem set. You can make these **global** assumptions by marking them with a double asterisk in parentheses like (**1), in the comment field. They will be used in every section. 
 
-# Declaring variables
+## Declaring variables
 
 Problems can get very complicated when constants are involved - variables that together.math is not supposed to solve, but leave alone. When together.math thinks it has to solve two equations for nine variables, it might very well go into a tailspin in the attempt. That's when it is important to declare what variables should be solved for. Use the "variables:" syntax for this purpose: 
 
