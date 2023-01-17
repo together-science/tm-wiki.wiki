@@ -7,7 +7,7 @@ together.math (pronounced "together math") is an online editor that:
 * Has an easy way to submit your homework to your instructor
 * Makes work for instructors easier with tools for sending, receiving, and grading assignments
 
-together.math is designed as a tool to help you **learn** and **demonstrate** algebra, not a crutch that will do it for you. 
+together.math is designed as a tool to help you **learn** and **demonstrate** algebra, not a crutch that will do it for you. We hope it will replace pencil and paper as the tool you use to do your math (or physics) homework!
 
 # Topics
 
