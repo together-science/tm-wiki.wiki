@@ -11,8 +11,9 @@ together.math can write and display lots of math. It can also verify a certain a
 
 * Basic arithmetic - addition (+), subtraction (-), multiplication (*), division (/). You write these items as you would in any text editor.
 * Powers (^) and roots (square- and nth). To write powers, use the "^" character, as in "x^2". To raise to a complicated power, use parentheses like in "x^(n+1)". To write a square root, type "sqrt." (the dot is important) and watch the appropriate symbol appear. Now fill in the placeholder for the argument. Other roots are written with "nroot."
-* logarithms - natural (ln(x), log(x)) and with arbitrary bases (log_n(x)). To write a log in base 10, write "log_10(x)"
+* exponential function and logarithms - exp(x), $e^x$ natural (ln(x), log(x)) and with arbitrary bases (log_n(x)). To write a log in base 10, write "log_10(x)"
 * sin (sin(x)), cosine (cos(x)) and other trigonometric functions.
+* together.math also understands some calculus, see the [Special Topics](Specific-math-topics) for more.
 
 In instant feedback mode:
 * When together.math doesn't understand the math you put in, it will put an orange border around the line. If your math was valid and you want the border to go away, write "(nc)" for "no checks" in the comment field. 
