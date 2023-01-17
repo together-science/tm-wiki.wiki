@@ -1,14 +1,14 @@
-The home page of together.math is at [https://math.together.science](https://math.together.science).
+The home page of together.math is at [https://math.together.science](https://math.together.science). We highly recommend you take the guided tour to get to know the interface. It is available from the menu, and also by opening a copy of the welcome document in the "Examples" folder.
 
 ## Signing in
 
 together.math lets you edit math documents – and store them for you. That’s why you need to be signed into the system with an id. You can use your Google or Microsoft id to sign in, or create an account with together.math if you don’t have one of those. We also offer options to sign in with just your email address or phone number, or use the system as a guest. Guest sign-ins are for trying out together.math. There are restrictions on guest accounts, and it is a good idea to sign in with a real account once you determine that you want to keep using our product. 
 
 Specifically, a guest account has the following restrictions:
- - No sharing, printing, submissions, generating template links
- - Only one document will be in your collection
- - After 3 days, we will prompt you to upgrade to a real account
- - After 7 days, you will only be able to upgrade
+ - No sharing, submissions, generating template links
+ - You can create only up to 5 documents at a time
+ - After 3 days, we will prompt you to register with a real account
+ - After 7 days, you will only be able to register
 
 ## Recent document, templates, and examples
 
