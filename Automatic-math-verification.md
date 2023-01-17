@@ -27,7 +27,7 @@ $$
 x = 2 * h_{Bill} + 2
 $$
 
-together.math will substitute the values it figured out for $h_{Bill}$ ( $160 cm$ ) and $x$ ( $322 cm$ ) and conclude that $322 = 2*160 + 2$ is true. 
+together.math will substitute the values it figured out for $h_{Bill}$ ( $160$ ) and $x$ ( $322$ ) and conclude that $322 = 2*160 + 2$ is true. 
 
 ## Global assumptions
 
@@ -40,3 +40,7 @@ Problems can get very complicated when constants are involved - variables that t
 $$
 variables: x,y
 $$
+
+## Physical units
+
+together.math knows all SI and many useful imperial units, such as "m" or "kg". You can enable units in settings. Note that when you do, their names are not available as variables, so you could not e.g. use a variable named "m" for mass, unless you explicitly declare this variable (see above). To see a list of units, visit ![Physical units](/)
