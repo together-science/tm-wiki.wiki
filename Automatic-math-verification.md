@@ -27,7 +27,7 @@ $$
 x = 2 * h_{Bill} + 2
 $$
 
-together.math will substitute the values it figured out for $h_{Bill}$ ($160 cm$) and $x$ ($322 cm$) and conclude that $322 = 2*160 + 2$ is true. 
+together.math will substitute the values it figured out for $h_{Bill}$ ( $160 cm$ ) and $x$ ( $322 cm$ ) and conclude that $322 = 2*160 + 2$ is true. 
 
 ## Global assumptions
 
