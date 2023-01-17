@@ -9,6 +9,8 @@
 
 together.math can write and display lots of math. It can also verify a certain amount of it:
 
+* Variable names - simple names ( $x$ ), multi-character names ( $quantity$ ) or indexed_names ( $height_{Bill}$ ). Greek letters are allowed. Numbers can only be following characters.
+* We made the choice to allow multi-character variable names. This has important consequences for implicit products: You might be tempted to write $ax$ to mean the product of $a$ and $x$, but in together.math, you need to remember to place a space in between: $a\\;x$
 * Basic arithmetic - addition (+), subtraction (-), multiplication (*), division (/). You write these items as you would in any text editor.
 * Powers (^) and roots (square- and nth). To write powers, use the "^" character, as in "x^2". To raise to a complicated power, use parentheses like in "x^(n+1)". To write a square root, type "sqrt." (the dot is important) and watch the appropriate symbol appear. Now fill in the placeholder for the argument. Other roots are written with "nroot."
 * exponential function and logarithms - exp(x), $e^x$ natural (ln(x), log(x)) and with arbitrary bases (log_n(x)). To write a log in base 10, write "log_10(x)"
