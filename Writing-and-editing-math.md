@@ -21,7 +21,7 @@ In instant feedback mode:
 * When together.math doesn't understand the math you put in, it will put an orange border around the line. If your math was valid and you want the border to go away, write "(nc)" for "no checks" in the comment field. 
 * When together.math thinks your math was understandable, but incorrect as far as it can tell, it will put a red border around the math line. If your math was correct and you want the border to go away, write "(nc)" for "no checks" in the comment field. See the first math line in the welcome document for an example. 
 
-# Reserved names
+## Reserved names
 
 e, i and pi are reserved constant names. 
 
@@ -48,6 +48,7 @@ One of our favorite features is drag-and-drop math. You can select parts of term
 
 ## Full list of commands for writing special math
 
+### Fully supported:
 * +- - plus/minus
 * \>= - greater than or equal to
 * \<= - less than or equal to
@@ -57,14 +58,14 @@ One of our favorite features is drag-and-drop math. You can select parts of term
 * nroot. or root. - n-th root
 * abs( - creates the vertical bars for the absolute value function
 
-Calculus:
+### Calculus (fully supported):
 * d. - the differential "d" for calculus. Needs to be followed by a variable. Use this in integrals. Use diff. for an easier time with differentiating. 
 * p. - the "partial operator delta". Needs to be followed by a variable.
 * int. - creates an indefinite integral
 * defint. - creates a definite integral
 * diff. - creates a differentiation operator
 
-Symbols for writing only, not for verification / feedback:
+### Symbols for writing only, not for verification / feedback:
 * infinity - the infinity symbol
 * vec. - prefix for a vector variable
 * product. - creates the product operator ( $\\Pi$ )
