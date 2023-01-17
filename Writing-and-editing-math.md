@@ -63,8 +63,6 @@ Calculus:
 * int. - creates an indefinite integral
 * defint. - creates a definite integral
 * diff. - creates a differentiation operator
-* del. or nabla. - create the Del or Nabla operator ( $\\nabla$ )
-* laplace. - creates the Laplace operator ( $\\Delta$ )
 
 Symbols for writing only, not for verification / feedback:
 * infinity - the infinity symbol
@@ -72,6 +70,8 @@ Symbols for writing only, not for verification / feedback:
 * product. - creates the product operator ( $\\Pi$ )
 * sum. - creates the sum operator ( $\\sum$ )
 * equals. - you need this to write things like "i=1" in the base of a sum or product. Write "iequals.1"
+* del. or nabla. - creates the Del or Nabla operator ( $\\nabla$ )
+* laplace. - creates the Laplace operator ( $\\Delta$ )
 
 
 
