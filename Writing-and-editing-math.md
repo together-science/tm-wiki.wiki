@@ -22,3 +22,20 @@ In instant feedback mode:
 ## Physical units
 
 together.math knows all SI and many useful imperial units, such as "m", "kg" or "in". To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page.
+
+## Navigating with Tab and Enter
+
+Arrow keys will get you wherever you want to go. But mostly, you are using only the math and comment fields of a math line. Tab and Shift-Tab will navigate using only these fields. Enter will leave the line and go down, but it will also create a new line if you are at the end of a section. 
+
+## Working without the keyboard
+
+### Menu bar
+
+When you edit a math line, you see the menu bar. In the center, you will find buttons to duplicate both sides of an equation, only the right side, or to duplicate and make all trivial calculations. If you click the "..." menu just to the left, you will find an entry to start your work from a numbered equation, if you have any. 
+
+### Context menu (right-click)
+
+When you right-click a math line, you bring up the context menu. It lets you mark the line as an assumption or numbered equation, perform all trivial calculations (as though using a calculator) or flip the sides. If you right-click a variable, you might have more options: If there are numbered equations with only that variable on the left side elsewhere in the document, then you can substitute the variable with one click. Additionally, if your equation is a quadratic normal form for that variable, then together.math will offer to insert the quadratic formula for you, with all the correct terms. 
+
+### Drag-and-drop math
+One of our favorite features is drag-and-drop math. You can select parts of terms with your mouse, and drag them to the other side of an equation. This will create a new line with the transformed equation, with all the right comments and logic operators. 
