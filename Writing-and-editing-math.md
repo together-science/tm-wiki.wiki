@@ -20,4 +20,4 @@ In instant feedback mode:
 
 ## Physical units
 
-together.math knows all SI and many useful imperial units, such as "m" or "kg". To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page.
+together.math knows all SI and many useful imperial units, such as "m", "kg" or "in". To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page.
