@@ -4,4 +4,5 @@
 * [Writing and editing math](Writing-and-editing-math)
 * [Automatic math verification](Automatic-math-verification)
 * [Specific math topics](Specific-math-topics)
+* [Limitations and known significant bugs](Limitations-and-known-significant-bugs)
 * [Misc](Miscellaneous)
