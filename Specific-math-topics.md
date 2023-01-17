@@ -22,10 +22,20 @@ $$
 x^2 = 1
 $$
 
-The solutions for $x$ are $x=1$ and $x=-1$. To tell together.math about all solutions, write
+The solutions for $x$ are $x=1$ and $x=-1$. 
+
+In instant feedback, together.math will accept partial solutions such as $x=1$. If the line is marked is correct this means that together.math thinks you found a valid solution. It does not mean that you found all valid solutions. To verify that you found all solutions, use the "solutions()" pseudo-function and compare it to a set of values:
 
 $$
 solutions(x) = \\{1, -1\\}
 $$
+
+When you have systems of equations with multiple variables, you can use tuples - lists of terms in parentheses - to validate them:
+
+$$
+solutions(x,y) = \\{(0,1), (0,-1)\\}
+$$
+
+
 
 
