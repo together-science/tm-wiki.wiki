@@ -1,3 +1,4 @@
+* [Home](Home)
 * [Navigating the home page](Navigating-the-home-page)
 * [Editing a document](Editing-a-document)
 * [Writing and editing math](Writing-and-editing-math)
