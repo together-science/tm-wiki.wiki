@@ -17,5 +17,7 @@ A lot of math can be written together.math, and a lot of it verified. But you ne
 ## Problems with multiple solutions
 
 * Many problems have more than one solution. Take for example the equation 
+
 $x^2 = 1$
+
 
