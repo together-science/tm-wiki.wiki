@@ -1,13 +1,17 @@
 ## Here is how you work with math lines:
 
-
+* Math lines have 4 fields. The most important one is roughly in the middle: The math field. Use it to type equations, terms, or whatever you feel like. 
+* At the left edge of a math line, there is a small field for a label. When you start from a numbered equation, you might want to put its number here. 
+* To the right of the label field, there is a small field for logic operators. Use it to write "=>" for implications and "<=>" for equivalence relationships. 
+* At the right edge of the math line, we have a field for text comments. Use it to point out what you did in a line, like "divided by 2"
 
 ## What math does together.math understand?
 
 together.math can write and display lots of math. It can also verify a certain amount of it:
 
-* Basic arithmetic - addition (+), subtraction (-), multiplication (*), division (/)
-* Powers (^) and roots (square- and nth)
-* logarithms - natural (ln(x), log(x)) and with arbitrary bases (log_n(x))
-* sin (sin(x)), cosine (cos(x)) and other trigonometric functions
-* Variables
+* Basic arithmetic - addition (+), subtraction (-), multiplication (*), division (/). You write these items as you would in any text editor.
+* Powers (^) and roots (square- and nth). To write powers, use the "^" character, as in "x^2". To raise to a complicated power, use parentheses like in "x^(n+1)". To write a square root, type "sqrt." (the dot is important) and watch the appropriate symbol appear. Now fill in the placeholder for the argument. Other roots are written with "nroot."
+* logarithms - natural (ln(x), log(x)) and with arbitrary bases (log_n(x)). To write a log in base 10, write "log_10(x)"
+* sin (sin(x)), cosine (cos(x)) and other trigonometric functions.
+* When together.math doesn't understand the math you put in, it will put an orange border around the line. If your math was valid and you want the border to go away, write "(nc)" for "no checks" in the comment field. 
+* When together.math thinks your math was understandable, but incorrect as far as it can tell, it will put a red border around the math line. If your math was correct and you want the border to go away, write "(nc)" for "no checks" in the comment field. See the first math line in the welcome document for an example. 
