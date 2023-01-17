@@ -22,4 +22,10 @@ $$
 x^2 = 1
 $$
 
+The solutions for $x$ are $x=1$ and $x=-1$. To tell together.math about all solutions, write
+
+$$
+solutions(x) = \{1, -1\}
+$$
+
 
