@@ -16,7 +16,7 @@ A lot of math can be written together.math, and a lot of it verified. But you ne
 
 ## Problems with multiple solutions
 
-* Many problems have more than one solution. Take for example the equation 
+* Many problems have more than one solution. together.math doesn't (yet) let you write multiple equations linked by AND or OR clauses, but instead uses set-notation to express solutions. Take for example the equation 
 
 $$
 x^2 = 1
@@ -30,7 +30,7 @@ $$
 solutions(x) = \\{1, -1\\}
 $$
 
-When you have systems of equations with multiple variables, you can use tuples - lists of terms in parentheses - to validate them:
+When you have systems of equations with multiple variables, you can use tuples - lists of terms in parentheses - to validate them. If we assume e.g. that $y=0$ for all solutions of $x$, we write:
 
 $$
 solutions(x,y) = \\{(0,1), (0,-1)\\}
