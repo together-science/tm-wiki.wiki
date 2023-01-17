@@ -13,8 +13,8 @@ In most homework tasks, you are given a problem statement. This typically contai
 
 $$
 \\begin{align}
-h_{Bill} = 160 cm& (*1) \\
-h_{Mary} = {h_Bill} + 2 cm& (*2)
+h_{Bill} &= 160 cm&\quad (*1) \\
+h_{Mary} &= {h_Bill} + 2 cm&\quad (*2)
 \\end{align}
 $$
 
