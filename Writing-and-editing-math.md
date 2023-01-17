@@ -60,7 +60,7 @@ One of our favorite features is drag-and-drop math. You can select parts of term
 
 ### Calculus (fully supported):
 * d. - the differential "d" for calculus. Needs to be followed by a variable. Use this in integrals. Use diff. for an easier time with differentiating. 
-* p. - the "partial operator delta". Needs to be followed by a variable.
+* p. - the "partial operator delta" ( $\\partial$ ). Needs to be followed by a variable.
 * int. - creates an indefinite integral
 * defint. - creates a definite integral
 * diff. - creates a differentiation operator
