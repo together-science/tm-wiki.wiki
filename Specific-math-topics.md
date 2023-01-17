@@ -25,7 +25,7 @@ $$
 The solutions for $x$ are $x=1$ and $x=-1$. To tell together.math about all solutions, write
 
 $$
-solutions(x) = \left{1, -1\right}
+solutions(x) = \\{1, -1\\}
 $$
 
 
