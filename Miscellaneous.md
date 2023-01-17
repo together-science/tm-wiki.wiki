@@ -1,7 +1,9 @@
 <a name="units"></a> 
 ## Units included in together.math
 
-together.math includes an understanding of all [SI](https://www.nist.gov/pml/owm/metric-si/si-units) and many useful imperial units. These can be enabled in document or section settings. 
+together.math includes an understanding of all [SI](https://www.nist.gov/pml/owm/metric-si/si-units), in many but not all scales, and many useful imperial units. These can be enabled in document or section settings. 
+
+To work with other units, declare them as variables in terms of the units below.
 
 ### SI Base units
 * A: ampere
