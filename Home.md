@@ -9,7 +9,7 @@ together.math (pronounced "together math") is an online editor that:
 
 together.math is designed as a tool to help you **learn** and **demonstrate** algebra, not a crutch that will do it for you. 
 
-#Topics
+# Topics
 
 Here are the specific topics you can learn about in this wiki:
 
