@@ -1,16 +1,16 @@
 <a name="units"></a> 
 ## Units included in together.math
 
-together.math includes an understanding of all S.I. and many useful imperial units. These can be enabled in document or section settings. 
+together.math includes an understanding of all [SI](https://www.nist.gov/pml/owm/metric-si/si-units) and many useful imperial units. These can be enabled in document or section settings. 
 
-### S.I. Base units
-* A: Ampere
-* K: Kelvin
+### SI Base units
+* A: ampere
 * cd: candela
+* K: kelvin
 * kg: kilogram
 * m: meter
+* mol: mole
 * s: second
-* mol: mol
 
 ## Derived units
 * Bq: $\frac1s$ (Becquerel)
