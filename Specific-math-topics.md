@@ -14,7 +14,7 @@ A lot of math can be written together.math, and a lot of it verified. But you ne
 * To mark a variable as a vector (with an arrow above it), type "vec." before the variable name (no space after it). Example: Type "vec.a" to produce $\overrightarrow{a}$.
 * You cannot presently write literal vectors or matrices 
 
-## Problems with multiple solutions
+## Expressing multiple solutions
 
 * Many problems have more than one solution. together.math doesn't (yet) let you write multiple equations linked by AND or OR clauses, but instead uses set-notation to express solutions. Take for example the equation 
 
