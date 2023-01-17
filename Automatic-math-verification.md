@@ -43,4 +43,4 @@ $$
 
 ## Physical units
 
-together.math knows all SI and many useful imperial units, such as "m" or "kg". You can enable units in settings. Note that when you do, their names are not available as variables, so you could not e.g. use a variable named "m" for mass, unless you explicitly declare this variable (see above). To see a list of units, visit ![Physical units](Miscellaneous#units-included-in-togethermath)
+together.math knows all SI and many useful imperial units, such as "m" or "kg". You can enable units in settings. Note that when you do, their names are not available as variables, so you could not e.g. use a variable named "m" for mass, unless you explicitly declare this variable (see above). To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page.
