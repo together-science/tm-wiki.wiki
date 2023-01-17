@@ -15,6 +15,8 @@ together.math can write and display lots of math. It can also verify a certain a
 * sin (sin(x)), cosine (cos(x)) and other trigonometric functions.
 * together.math also understands some calculus, see the [Special Topics](Specific-math-topics) for more.
 
+* A note about fractions: together.math will format these automatically for you. To make sure that a whole term ends up in the numerator or denominator, use parentheses, or start writing the parts after together.math creates the fraction. together.math will remove unnecessary parentheses later, once it understands what you wanted to do. 
+
 In instant feedback mode:
 * When together.math doesn't understand the math you put in, it will put an orange border around the line. If your math was valid and you want the border to go away, write "(nc)" for "no checks" in the comment field. 
 * When together.math thinks your math was understandable, but incorrect as far as it can tell, it will put a red border around the math line. If your math was correct and you want the border to go away, write "(nc)" for "no checks" in the comment field. See the first math line in the welcome document for an example. 
