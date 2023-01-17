@@ -41,6 +41,8 @@ $$
 variables: x,y
 $$
 
+Another reason to declare variables is to override units. If physical units are "on", they will be recognized, and all of a sudden you cannot use "m" to mean the mass of an object in a physics problem. Declaring the variable solves that problem - but of course the unit is now not visible. Be careful not to mix the two uses of a name, and if you declare variables, make sure always to declare ALL the ones you mean to solve for. 
+
 ## Physical units
 
-together.math knows all SI and many useful imperial units, such as "m" or "kg". You can enable units in settings. Note that when you do, their names are not available as variables, so you could not e.g. use a variable named "m" for mass, unless you explicitly declare this variable (see above). To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page.
+together.math knows all SI and many useful imperial units, such as "m" or "kg". You can enable units in settings. Note that when you do, their names are not available as variables, so you could not e.g. use a variable named "m" for mass, unless you explicitly declare this variable (see above). To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page. Visually, physical units render as straight-up typeface, whereas variable names are _italicized_.
