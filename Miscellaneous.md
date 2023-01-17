@@ -1,10 +1,16 @@
 <a name="units"></a> 
 ## Units included in together.math
 
+together.math includes an understanding of all S.I. and many useful imperial units. These can be enabled in document or section settings. 
+
 ### S.I. Base units
 * A: Ampere
 * K: Kelvin
 * cd: candela
+* kg: kilogram
+* m: meter
+* s: second
+* mol: mol
 
 ## Derived units
 * Bq: $\frac1s$ (Becquerel)
@@ -66,7 +72,6 @@
 * k_B: (1381/100000000000000000000000000)*K^(-1)*kg*m^2*s^(-2)
 * kat: mol*s^(-1)
 * keV: (801088317/5000000000000000000000000)*kg*m^2*s^(-2)
-* kg: S.I. base unit kilogram
 * km: 1000*m
 * kmol: 1000*mol
 * l: (1/1000)*m^3
@@ -75,7 +80,6 @@
 * lbf: (2224111/500000)*kg*m*s^(-2)
 * lm: cd
 * lx: cd*m^(-2)
-* m: S.I. base unit meter
 * mA: (1/1000)*A
 * mF: (1/1000)*A^2*kg^(-1)*m^(-2)*s^4
 * mJ: (1/1000)*kg*m^2*s^(-2)
@@ -94,7 +98,6 @@
 * min: 60*s
 * mm: (1/1000)*m
 * mmol: (1/1000)*mol
-* mol: S.I. base unit mol
 * mph: (1397/3125)*m*s^(-1)
 * muA: (1/1000000)*A
 * muF: (1/1000000)*A^2*kg^(-1)*m^(-2)*s^4
@@ -122,6 +125,5 @@
 * pm: (1/1000000000000)*m
 * psi: (6894757/1000)*kg*m^(-1)*s^(-2)
 * rad: 1 (radian)
-* s: S.I. base unit second
 * sr: 1 (steradian)
 * yd: (1143/1250)*m
