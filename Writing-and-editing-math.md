@@ -48,28 +48,30 @@ One of our favorite features is drag-and-drop math. You can select parts of term
 
 ## Full list of commands for writing special math
 
-* infinity - the infinity symbol
+* +- - plus/minus
+* >= - greater than or equal to
+* <= - less than or equal to
+* != - not equal to
+* approx - the approximate comparison
+* sqrt. - square root
+* nroot. or root. - n-th root
+* abs( - creates the vertical bars for the absolute value function
 
+Calculus:
 * d. - the differential "d" for calculus. Needs to be followed by a variable. Use this in integrals. Use diff. for an easier time with differentiating. 
 * p. - the "partial operator delta". Needs to be followed by a variable.
 * int. - creates an indefinite integral
 * defint. - creates a definite integral
 * diff. - creates a differentiation operator
 * del. or nabla. - create the Del or Nabla operator ( $\\nabla$ )
-* laplace. - creates the Laplace operator ( $\\laplace$ )
+* laplace. - creates the Laplace operator ( $\\Delta $ )
 
+Symbols for writing only, not for verification / feedback:
+* infinity - the infinity symbol
 * vec. - prefix for a vector variable
-product.
-sum.
+* product. - creates the product operator ( $\\product$ )
+* sum. - creates the sum operator ( $\\sum$ )
+* equals. - you need this to write things like "i=1" in the base of a sum or product. Write "iequals.1"
 
-+-
-equals.
->=
-<=
-!=
-approx
-sqrt.
-nroot.
-root.
-abs(
+
 
