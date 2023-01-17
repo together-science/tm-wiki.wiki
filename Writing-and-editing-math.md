@@ -49,8 +49,8 @@ One of our favorite features is drag-and-drop math. You can select parts of term
 ## Full list of commands for writing special math
 
 * +- - plus/minus
-* >= - greater than or equal to
-* <= - less than or equal to
+* \>= - greater than or equal to
+* \<= - less than or equal to
 * != - not equal to
 * approx - the approximate comparison
 * sqrt. - square root
