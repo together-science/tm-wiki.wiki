@@ -21,6 +21,10 @@ In instant feedback mode:
 * When together.math doesn't understand the math you put in, it will put an orange border around the line. If your math was valid and you want the border to go away, write "(nc)" for "no checks" in the comment field. 
 * When together.math thinks your math was understandable, but incorrect as far as it can tell, it will put a red border around the math line. If your math was correct and you want the border to go away, write "(nc)" for "no checks" in the comment field. See the first math line in the welcome document for an example. 
 
+# Reserved names
+
+e, i and pi are reserved constant names. 
+
 ## Physical units
 
 together.math knows all SI and many useful imperial units, such as "m", "kg" or "in". To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page.
@@ -41,3 +45,31 @@ When you right-click a math line, you bring up the context menu. It lets you mar
 
 ### Drag-and-drop math
 One of our favorite features is drag-and-drop math. You can select parts of terms with your mouse, and drag them to the other side of an equation. This will create a new line with the transformed equation, with all the right comments and logic operators. Other drag-and-drop gestures are under development and we will share them soon.
+
+## Full list of commands for writing special math
+
+* infinity - the infinity symbol
+
+* d. - the differential "d" for calculus. Needs to be followed by a variable. Use this in integrals. Use diff. for an easier time with differentiating. 
+* p. - the "partial operator delta". Needs to be followed by a variable.
+* int. - creates an indefinite integral
+* defint. - creates a definite integral
+* diff. - creates a differentiation operator
+* del. or nabla. - create the Del or Nabla operator ( $\\nabla$ )
+* laplace. - creates the Laplace operator ( $\\laplace$ )
+
+* vec. - prefix for a vector variable
+product.
+sum.
+
++-
+equals.
+>=
+<=
+!=
+approx
+sqrt.
+nroot.
+root.
+abs(
+
