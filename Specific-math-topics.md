@@ -10,8 +10,11 @@ A lot of math can be written together.math, and a lot of it verified. But you ne
 
 ## Linear Algebra
 
+* Support for linear algebra is very limited right now. We will improve it in the near future. 
 * To mark a variable as a vector (with an arrow above it), type "vec." before the variable name (no space after it). Example: Type "vec.a" to produce $\overrightarrow{a}$.
-* To type a literal vector, 
-* To enter a literal matrix, 
+* You cannot presently write literal vectors or matrices 
 
 ## Problems with multiple solutions
+
+* Many problems have more than one solution. Take for example the equation 
+$$ x^2 = 1 $$
