@@ -52,3 +52,7 @@ Select more (or fewer) libraries (packages) to available for the "import" statem
 
 For a more academic look to your homework, select a serif font. 
 
+## Section settings
+
+Instant feedback, physical units, epsilon for equality, and math font size can also be configured on a per-section basis. Such settings override the document settings for the section you apply them to.
+
