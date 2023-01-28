@@ -26,7 +26,7 @@ Switching this on will verify your math every time you exit a math edit field. S
 
 ### Physical units
 
-If you select this option, math display and instant verification will recognize physical units. Physical units are rendered straight, whereas variables are in _italics_. See <> for more details.
+If you select this option, math display and instant verification will recognize physical units. Physical units are rendered straight, whereas variables are in _italics_. See ["Physical units"](Miscellaneous#units-included-in-togethermath) for more details.
 
 ### Available to copy with link
 
