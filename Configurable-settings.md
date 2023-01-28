@@ -22,7 +22,7 @@ We may enable this option in the next few weeks. If you see it, you can turn it 
 
 ### Instant feedback
 
-Switching this on will verify your math every time you exit a math edit field. See <> for more details.
+Switching this on will verify your math every time you exit a math edit field. See ["Automatic math verification"](Automatic-math-verification) for more details.
 
 ### Physical units
 
