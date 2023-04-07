@@ -45,4 +45,8 @@ Another reason to declare variables is to override units. If physical units are 
 
 ## Physical units
 
-together.math knows all SI and many useful imperial units, such as "m" or "kg". You can enable units in settings. Note that when you do, their names are not available as variables, so you could not e.g. use a variable named "m" for mass, unless you explicitly declare this variable (see above). To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page. Visually, physical units render as straight-up typeface, whereas variable names are _italicized_.
+together.math knows all SI and many useful imperial units, such as "m" or "kg". You can enable units in settings. Note that when you do, their names are not available as variables, so you could not e.g. use a variable named "m" for mass, unless you explicitly declare this variable (see above). To see a list of units, visit our [Physical Units](Miscellaneous#units-included-in-togethermath) page. Visually, physical units render as straight-up typeface in blue, whereas variable names are _italicized_ and the color of regular text.
+
+## More than one solution
+
+See this page to learn about expressing multiple solutions (e.g. for quadratic or cubic equations)
