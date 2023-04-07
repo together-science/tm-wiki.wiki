@@ -16,7 +16,7 @@ A lot of math can be written together.math, and a lot of it verified. But you ne
 
 ## Expressing multiple solutions
 
-* Many problems have more than one solution. together.math doesn't (yet) let you write multiple equations linked by AND or OR clauses, but instead uses set-notation to express solutions. Take for example the equation 
+Many problems have more than one solution. together.math doesn't (yet) let you write multiple equations linked by AND or OR clauses, but instead uses set-notation to express solutions. Take for example the equation 
 
 $$
 x^2 = 1
