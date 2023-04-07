@@ -30,10 +30,22 @@ $$
 solutions(x) = \\{1, -1\\}
 $$
 
+Alternatively, can compare the variable to the set of solutions. If together.math see a single variable or tuple compared to a set, it will assume that you meant this as short-hand for solutions(variable):
+
+$$
+x = \\{1, -1\\}
+$$
+
+is the same as
+
+$$
+solutions(x) = \\{1, -1\\}
+$$
+
 When you have systems of equations with multiple variables, you can use tuples - lists of terms in parentheses - to validate them. If we assume e.g. that $y=0$ for all solutions of $x$, we write:
 
 $$
-solutions(x,y) = \\{(0,1), (0,-1)\\}
+solutions(x,y) = \\{(1,0), (-1,0)\\}
 $$
 
 
