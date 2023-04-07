@@ -30,7 +30,7 @@ $$
 solutions(x) = \\{1, -1\\}
 $$
 
-Alternatively, can compare the variable to the set of solutions. If together.math see a single variable or tuple compared to a set, it will assume that you meant this as short-hand for solutions(variable):
+Alternatively, can compare the variable to the set of solutions. If together.math sees a single variable or tuple compared to a set, it will assume that you meant this as short-hand for solutions(variable):
 
 $$
 x = \\{1, -1\\}
