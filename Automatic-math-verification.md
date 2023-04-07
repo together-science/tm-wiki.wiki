@@ -49,4 +49,4 @@ together.math knows all SI and many useful imperial units, such as "m" or "kg". 
 
 ## More than one solution
 
-See this page to learn about expressing multiple solutions (e.g. for quadratic or cubic equations)
+See [this page](Specific-math-topics#expressing-multiple-solutions) to learn about expressing multiple solutions (e.g. for quadratic or cubic equations)
