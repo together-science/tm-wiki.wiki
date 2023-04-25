@@ -36,6 +36,11 @@ Here are the specific topics you can learn about in this wiki:
 * Labels, logic and comments
 * Navigating with Tab and Enter
 
+## Math without typing
+* Drag-and-drop math
+* Math with he Menu bar
+* Math with the context menu
+
 ## Automatic math verification
 * Checking equations and other relations
 * Assumptions and systems of assumptions
