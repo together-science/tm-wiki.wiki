@@ -2,6 +2,7 @@
 * [Navigating the home page](Navigating-the-home-page)
 * [Editing a document](Editing-a-document)
 * [Writing and editing math](Writing-and-editing-math)
+* [Math without typing](Math-without-typing)
 * [Automatic math verification](Automatic-math-verification)
 * [Specific math topics](Specific-math-topics)
 * [Configurable settings](Configurable-settings)
