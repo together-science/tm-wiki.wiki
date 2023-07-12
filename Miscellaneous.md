@@ -5,11 +5,11 @@ By default, together.math uses single-character variables like "x", "y", "a" etc
 
 BUT: This comes with a tradeoff. When multi-character names are allowed, together.math doesn't know whether "ax" is the product of "a" and "x", or another variable named "ax". It will always interpret these as a variable name. Consequently, if you want to write something like 
 
-"ax^2 + bx + c"
+ax^2 + bx + c
 
 in multi-char mode, you need to insert space between the names:
 
-"a x^2 + b x + c". '
+a x^2 + b x + c
 
 This is subtle and hard to see. We recommend sticking with single-character mode. We switched the default to single-character because we made this mistake too often, and we should know better!
 
