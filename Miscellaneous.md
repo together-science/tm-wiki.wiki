@@ -1,7 +1,17 @@
 <a name="multichar"></a> 
 ## Variable names and other identifiers
 
-By default, together.math uses single-character variables like "x", "y", "a" etc., and also single-greek letter names like "alpha" The "Allow multi-character variable names" setting in both the document settings and each section's settings makes it possible to switch that, so you can use variable names like "mass" or "position" or "length". BUT: This comes with a tradeoff. When multi-character names are allowed, together.math doesn't know whether "ax" is the product of "a" and "x", or another variable named "ax". It will always interpret these as a variable name. Consequently, if you want to write something like "ax^2 + bx + c" in multi-char mode, you need to insert space between the names: "a x^2 + b x + c". This is subtle and hard to see. We recommend sticking with single-character mode. We switched the default to single-character because we made this mistake too often, and we should know better!
+By default, together.math uses single-character variables like "x", "y", "a" etc., and also single-greek letter names like "alpha" The "Allow multi-character variable names" setting in both the document settings and each section's settings makes it possible to switch that, so you can use variable names like "mass" or "position" or "length". 
+
+BUT: This comes with a tradeoff. When multi-character names are allowed, together.math doesn't know whether "ax" is the product of "a" and "x", or another variable named "ax". It will always interpret these as a variable name. Consequently, if you want to write something like 
+
+"ax^2 + bx + c"
+
+in multi-char mode, you need to insert space between the names:
+
+"a x^2 + b x + c". '
+
+This is subtle and hard to see. We recommend sticking with single-character mode. We switched the default to single-character because we made this mistake too often, and we should know better!
 
 <a name="units"></a> 
 ## Units included in together.math
