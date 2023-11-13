@@ -7,4 +7,6 @@
 * [Specific math topics](Specific-math-topics)
 * [Configurable settings](Configurable-settings)
 * [Limitations and known significant bugs](Limitations-and-known-significant-bugs)
+* [Submissions](Submissions)
 * [Misc](Miscellaneous)
+
