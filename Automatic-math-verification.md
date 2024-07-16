@@ -35,8 +35,8 @@ Problems can get very complicated when constants are involved - variables that t
 
 $$
 \\begin{align}
-let &a:free \\
-let &c:constant \\
+let\\;&a:free \\
+let\\;&c:constant \\
 \\end{align}
 $$
 
