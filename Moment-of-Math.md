@@ -44,7 +44,7 @@ a&=2+3
 \\end{align}
 $$
 
-the second line will be marked "wrong", but the third line will be "relatively correct". Note that this is assessed heuristically and there is only a limited number of cases where MoM/together.math can come to this conclusion.
+    the second line will be marked "wrong", but the third line will be "relatively correct". Note that this is assessed heuristically and there is only a limited number of cases where MoM/together.math can come to this conclusion.
 
 MoM will combine the correct, incorrect and relatively correct lines into the "relevant lines". It then calculates the weighted sum of the line numbers in those categories and divides by the total number of relevant lines to arrive at the "work score". This will be cut off at 0 and never be negative. In the current rubric (see below), the weights are correct = 1, incorrect = -1, relatively correct = 0.5.  
   
