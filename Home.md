@@ -13,7 +13,7 @@ together.math is designed as a tool to help you **learn** and **demonstrate** al
 
 # Topics
 
-Here are the specific topics you can learn about in this wiki:
+Here are the specific topics you can learn about in this wiki (use the sidebar to navigate):
 
 ## Moment of Math
 * Overview
