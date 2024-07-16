@@ -10,7 +10,7 @@
 together.math can write and display lots of math. It can also verify a certain amount of it:
 
 * Variable names - simple names ( $x$ ), multi-character names ( $quantity$ ) or indexed_names ( $height_{Bill}$ ). Greek letters are allowed. Numbers can only be following characters.
-* We made the choice to allow multi-character variable names. This has important consequences for implicit products: You might be tempted to write $ax$ to mean the product of $a$ and $x$, but in together.math, you need to remember to place a space in between: $a\\;x$
+* We made the choice (enable this in settings) to allow multi-character variable names. This has important consequences for implicit products: When multi-character names are enabled, you might be tempted to write $ax$ to mean the product of $a$ and $x$, but in together.math, you need to remember to place a space in between: $a\\;x$. The confusion this can cause was the principal reason why we disabled multi-character names by default.
 * Basic arithmetic - addition (+), subtraction (-), multiplication (*), division (/). You write these items as you would in any text editor.
 * Powers (^) and roots (square- and nth). To write powers, use the "^" character, as in "x^2". To raise to a complicated power, use parentheses like in "x^(n+1)". To write a square root, type "sqrt." (the dot is important) and watch the appropriate symbol appear. Now fill in the placeholder for the argument. Other roots are written with "nroot."
 * exponential function and logarithms - exp(x), $e^x$ natural (ln(x), log(x)) and with arbitrary bases (log_n(x)). To write a log in base 10, write "log_10(x)"
@@ -20,12 +20,12 @@ together.math can write and display lots of math. It can also verify a certain a
 * A note about fractions: together.math will format these automatically for you. To make sure that a whole term ends up in the numerator or denominator, use parentheses, or start writing the parts after together.math creates the fraction. together.math will remove unnecessary parentheses later, once it understands what you wanted to do. 
 
 In instant feedback mode:
-* When together.math doesn't understand the math you put in, it will put an orange border around the line. If your math was valid and you want the border to go away, write "(nc)" for "no checks" in the comment field. 
-* When together.math thinks your math was understandable, but incorrect as far as it can tell, it will put a red border around the math line. If your math was correct and you want the border to go away, write "(nc)" for "no checks" in the comment field. See the first math line in the welcome document for an example. 
+* When together.math doesn't understand the math you put in, it will put an purple border under the line.
+* When together.math thinks your math was understandable, but incorrect as far as it can tell, it will put a red border under the math line. 
 
 ## Reserved names
 
-e, i and pi are reserved constant names. 
+e, i and pi are reserved constant names. You CANNOT use these as variable names.
 
 ## Physical units
 
