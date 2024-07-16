@@ -41,6 +41,6 @@ $$a=2+3$$
 the second line will be marked "wrong", but the third line will be "relatively correct". Note that this is assessed heuristically and there is only a limited number of cases where MoM/together.math can come to this conclusion.
 
 Notes:
-1. In systems of equations with multiple solutions (such as $x^2=1$), statements that are only true about one/some of the solutions, but not all, are considered correct. You might see them marked with a light-green dot as compared to a solid green dot.
+1. In systems of equations with multiple solutions (such as $x^2=1$), statements that are only true about one/some of the solutions, but not all, are considered correct. An example would be $x=1$. You will see them marked with a light-green dot as compared to a solid green dot. This enables you to reason about multiple cases separately. 
 
 
