@@ -45,17 +45,10 @@ Notes:
 
 ## Rubrics
 A rubric is a TypeScript structure that specifies the following parameters:
-`class TSMoMRubric {
-    trueWeight?: number;
-    falseWeight?: number;
-    relativeWeight?: number;
-    workMin?: number;
-    workMax?: number;
-    workWeight?: number; // goes into score formula
-    answerWeight?: number; // goes into score formula
-    answerMode?: "sum" | "avg"; // for problems with multiple answers
-    partialCredit?: boolean; // if true, answer doesn't have to be correct to get points
-    formula?: (rubric: TSMoMRubric, lineStats:TSLineStats, answerStats:number[], difficulty:number, workMin:number, workMax:number)
-        =>TSMoMScore;
-}`
+<img width="654" alt="image" src="https://github.com/user-attachments/assets/5d23521c-1383-49f2-a11f-28b597b4cfa0">  
+The current rubric parameters for MoM (and Solution Showdown 1) are:
+<img width="266" alt="image" src="https://github.com/user-attachments/assets/ba597032-6ec3-4232-8455-50e210a455bd">
+Along with the formula:  
+<img width="761" alt="image" src="https://github.com/user-attachments/assets/ed8c9dae-aa4d-4115-8efc-c0e30f679416">
+
 
