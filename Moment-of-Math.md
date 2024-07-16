@@ -1,7 +1,10 @@
 Moment of Math (MoM for short) is a classroom activity and practice tool that can give you an unlimited supply of practice problems for algebra.
 
 **Students**:
-Come to solve a challenge for a few minutes, or participate in an online competition! In MoM, your work counts toward your score, and you can send a transcript of what you did to your teacher, or a friend! 
+* Come to solve a challenge for a few minutes, or participate in an online competition!
+* In MoM, your work counts toward your score
+* You can send a transcript of what you did to your teacher, your parents, or a friend! 
+* Earn badges and join your friends in keeping track of your progress!
 
 **Teachers**: 
 * You can create assignments of multiple problems in MoM and send them to your class, either with individualized parameters or with all common numbers.
