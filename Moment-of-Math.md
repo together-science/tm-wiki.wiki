@@ -46,8 +46,16 @@ $$
 
 the second line will be marked "wrong", but the third line will be "relatively correct". Note that this is assessed heuristically and there is only a limited number of cases where MoM/together.math can come to this conclusion.
 
+MoM will combine the correct, incorrect and relatively correct lines into the "relevant lines". It then calculates the weighted sum of the line numbers in those categories and divides by the total number of relevant lines to arrive at the "work score". This will be cut off at 0 and never be negative. In the current rubric (see below), the weights are correct = 1, incorrect = -1, relatively correct = 0.5.  
+  
+You can see that 5 correct and 5 incorrect lines cancel each other out for a work score of 0. But 3 correct lines, 1 incorrect line, and 2 relatively correct lines (a typical scenario for making one mistake) works out to $3*1 + 1*(-1) + 2*0.5 = 3$, which we then divide by the total number of relevant lines ($6$) to come up with a normalized work score of $0.5$.  
+  
+The "answer score" is computed by scoring $1$ for each correct answer in a problem (note: There are no problems with multiple answers in Solution Showdown 1), and then combining the individual scores according to the method (average or sum) in the rubric.  
+  
+The work score will be combined with the answer score according to the weights in the rubric, currently 50% and 50%, and the result is multiplied with the difficulty to arrive at the final score.  
+
 Notes:
-1. In systems of equations with multiple solutions (such as $x^2=1$), statements that are only true about one/some of the solutions, but not all, are considered correct. An example would be $x=1$. You will see them marked with a light-green dot as compared to a solid green dot. This enables you to reason about multiple cases separately. 
+1. In systems of equations with multiple solutions (such as $x^2=1$), statements that are only true about one/some of the solutions, but not all, are considered correct. An example would be $x=1$. You will see them marked with a light-green dot as compared to a solid green dot. This enables you to reason about multiple cases separately. You can read more about this topic [here]()
 
 ## Rubrics
 A rubric is a TypeScript structure that specifies the parameters for calculating scores from line counts. In particular, you see below the parameters currently used for **MoM** and **Solution Showdown 1**:
