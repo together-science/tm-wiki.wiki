@@ -29,7 +29,7 @@ or
 $a>2$  
 will each be counted as one correct line of work.
   3. Equalities or inequalities can be split across 2 lines. If you write a line stating  
-> $$5=3+2+2$$  
+    $$5=3+2+2$$  
 followed by a line  
 $$=4+1$$   
 then the latter line is also deemed correct: Every half-equality of half-inequality (i.e. a relation sign followed by an expression, but no left side of the relation) is compared to the right side (or simple expression) of the line above. 
