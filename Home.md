@@ -1,6 +1,6 @@
 # Welcome to the together.math and Moment of Math wiki!
 
-*together.math* (pronounced "together math") is an online editor that:
+**together.math** (pronounced "together math") is an online editor that:
 * Makes is easy to write up your math problems and show your work, beautifully
 * Helps you with instant correctness feedback
 * Lets you collaborate live on your work with friends
@@ -9,7 +9,7 @@
 
 together.math is designed as a tool to help you **learn** and **demonstrate** algebra, not a crutch that will do it for you. We hope it will replace pencil and paper as the tool you use to do your math (or physics) homework!
 
-*Moment of Math* (*MoM* for short) is a classroom activity and practice tool that can give you an unlimited supply of practice problems for algebra. Come to solve a challenge for a few minutes, or participate in an online competition! In MoM, your work counts toward your score, and you can send a transcript of what you did to your teacher, or a friend! *Teachers*: You can create assignments of multiple problems in MoM and send them to your class, either with individualized parameters or with all common numbers. No matter what you choose, MoM will make it trivial for you to assess the correctness and review the work of your students.
+**Moment of Math** (*MoM* for short) is a classroom activity and practice tool that can give you an unlimited supply of practice problems for algebra. Come to solve a challenge for a few minutes, or participate in an online competition! In MoM, your work counts toward your score, and you can send a transcript of what you did to your teacher, or a friend! **Teachers**: You can create assignments of multiple problems in MoM and send them to your class, either with individualized parameters or with all common numbers. No matter what you choose, MoM will make it trivial for you to assess the correctness and review the work of your students.
 
 # Topics
 
