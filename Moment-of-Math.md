@@ -19,7 +19,7 @@ Lines of work are assessed according to the following criteria: Text lines don't
 
 * Expressions that stand alone are considered neutral and don't count towards the score. Example: $5+1+6+7$.
 * Tautologies are also considered neutral and do not count. Example: $a=a$.
-* Mathematical statements that MoM can assess to be correct count as one line of work each:
+* Mathematical statements that MoM can assess to be correct (marked with green dots when instant feedback is enabled) count as one line of work each:
   1. Equalities or inequalities that can be verified without context, such as $4+1=5$
   2. Equalities or inequalities that are consistent with the system of givens stated for a problem. For example, if you wrote a line  
 $let\\;a=5$  
@@ -33,5 +33,14 @@ $$5=3+2+2$$
 followed by a line  
 $$=4+1$$   
 then the latter line is also deemed correct: Every half-equality of half-inequality (i.e. a relation sign followed by an expression, but no left side of the relation) is compared to the right side (or simple expression) of the line above. 
+  4. Mathematical statements that are wrong with or without the context of givens (marked with red dots when instant feedback is enabled) count as an incorrect line of work.
+  5. Statements that are incorrect, but would be correct if the preceding line of work had been correct, are counted as "relatively correct" (marked with orange dots) if partial credit is enabled. As an example, in the block  
+$$let a=3+3$$  
+$$a=5$$  
+$$a=2+3$$  
+the second line will be marked "wrong", but the third line will be "relatively correct". Note that this is assessed heuristically and there is only a limited number of cases where MoM/together.math can come to this conclusion.
+
+Notes:
+1. In systems of equations with multiple solutions (such as $x^2=1$), statements that are only true about one/some of the solutions, but not all, are considered correct. You might see them marked with a light-green dot as compared to a solid green dot.
 
 
