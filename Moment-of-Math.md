@@ -53,7 +53,7 @@ The "answer score" is computed by scoring $1$ for each correct answer in a probl
 The work score will be combined with the answer score according to the weights in the rubric, currently 50% and 50%, and the result is multiplied with the difficulty to arrive at the final score.  
 
 Notes:
-1. In systems of equations with multiple solutions (such as $x^2=1$), statements that are only true about one/some of the solutions, but not all, are considered correct. An example would be $x=1$. You will see them marked with a light-green dot as compared to a solid green dot. This enables you to reason about multiple cases separately. You can read more about this topic [here](Specific-math-topics#expressing-multiple-solutions)
+1. In systems of equations with multiple solutions (such as $x^2=1$), statements that are only true about one/some of the solutions, but not all, are considered correct. An example would be $x=1$. You will see them marked with a light-green dot as compared to a solid green dot. This enables you to reason about multiple cases separately. You can read more about this topic [here](Specific-math-topics#expressing-multiple-solutions).
 
 ## Rubrics
 A rubric is a TypeScript structure that specifies the parameters for calculating scores from line counts. In particular, you see below the parameters currently used for **MoM** and **Solution Showdown 1**:
