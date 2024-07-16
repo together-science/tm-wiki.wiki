@@ -35,7 +35,6 @@ $$=4+1$$
 then the latter line is also deemed correct: Every half-equality of half-inequality (i.e. a relation sign followed by an expression, but no left side of the relation) is compared to the right side (or simple expression) of the line above. 
   4. Mathematical statements that are wrong with or without the context of givens (marked with red dots when instant feedback is enabled) count as an incorrect line of work.
   5. Statements that are incorrect, but would be correct if the preceding line of work had been correct, are counted as "relatively correct" (marked with orange dots) if partial credit is enabled. As an example, in the block  
-
 $$
 \\begin{align}
 let\\;a&=3+3 \\
@@ -43,7 +42,6 @@ a&=5 \\
 a&=2+3
 \\end{align}
 $$
-
 the second line will be marked "wrong", but the third line will be "relatively correct". Note that this is assessed heuristically and there is only a limited number of cases where MoM/together.math can come to this conclusion.
 
 MoM will combine the correct, incorrect and relatively correct lines into the "relevant lines". It then calculates the weighted sum of the line numbers in those categories and divides by the total number of relevant lines to arrive at the "work score". This will be cut off at 0 and never be negative. In the current rubric (see below), the weights are correct = 1, incorrect = -1, relatively correct = 0.5.  
