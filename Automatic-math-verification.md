@@ -34,8 +34,10 @@ together.math will substitute the values it figured out for $h_{Bill}$ ( $160$ )
 Problems can get very complicated when constants are involved - variables that together.math is not supposed to solve, but leave alone. When together.math thinks it has to solve two equations for nine variables, it might very well go into a tailspin in the attempt. That's when it is important to declare what variables to leave alone. You can use the decorator "free" or "constant" interchangeably:
 
 $$
-let a:free
-let c:constant
+\\begin{align}
+let &a:free \\
+let &c:constant \\
+\\end{align}
 $$
 
 Another reason to declare variables is to override units. If physical units are "on", they will be recognized, and all of a sudden you cannot use "m" to mean the mass of an object in a physics problem. Declaring the variable solves that problem - but of course the unit is now not visible. Be careful not to mix the two uses of a name!
