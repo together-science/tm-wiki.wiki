@@ -43,4 +43,19 @@ the second line will be marked "wrong", but the third line will be "relatively c
 Notes:
 1. In systems of equations with multiple solutions (such as $x^2=1$), statements that are only true about one/some of the solutions, but not all, are considered correct. An example would be $x=1$. You will see them marked with a light-green dot as compared to a solid green dot. This enables you to reason about multiple cases separately. 
 
+## Rubrics
+A rubric is a TypeScript structure that specifies the following parameters:
+`class TSMoMRubric {
+    trueWeight?: number;
+    falseWeight?: number;
+    relativeWeight?: number;
+    workMin?: number;
+    workMax?: number;
+    workWeight?: number; // goes into score formula
+    answerWeight?: number; // goes into score formula
+    answerMode?: "sum" | "avg"; // for problems with multiple answers
+    partialCredit?: boolean; // if true, answer doesn't have to be correct to get points
+    formula?: (rubric: TSMoMRubric, lineStats:TSLineStats, answerStats:number[], difficulty:number, workMin:number, workMax:number)
+        =>TSMoMScore;
+}`
 
