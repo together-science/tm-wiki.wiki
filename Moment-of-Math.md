@@ -22,6 +22,10 @@ Lines of work are assessed according to the following criteria: Text lines don't
 * Mathematical statements that MoM can assess to be correct count as one line of work each:
   1. Equalities or inequalities that can be verified without context, such as $4+1=5$
   2. Equalities or inequalities that are consistent with the system of givens stated for a problem. For example, if you wrote a line $let a =5$, then a line stating that $a=4+1$ or $a>2$ will be counted as one correct line of work.
-  3. Equalities or inequalities can be split across 2 lines. If you write a line stating $$5=3+2+2$$ followed by a line $$=4+1$$, then the latter line is also deemed correct: Every half-equality of half-inequality (i.e. a relation sign followed by an expression, but no left side of the relation) is compared to the right side (or simple expression) of the line above. 
+  3. Equalities or inequalities can be split across 2 lines. If you write a line stating 
+$$5=3+2+2$$
+followed by a line
+$$=4+1$$
+then the latter line is also deemed correct: Every half-equality of half-inequality (i.e. a relation sign followed by an expression, but no left side of the relation) is compared to the right side (or simple expression) of the line above. 
 
 
