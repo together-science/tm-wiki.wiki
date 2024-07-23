@@ -49,7 +49,7 @@ $$
 
 MoM will combine the correct, incorrect and relatively correct lines into the "relevant lines". It then calculates the weighted sum of the line numbers in those categories and divides by the total number of relevant lines to arrive at the "work score". This will be cut off at 0 and never be negative. In the current rubric (see below), the weights are correct = 1, incorrect = -1, relatively correct = 0.5.  
   
-You can see that 5 correct and 5 incorrect lines cancel each other out for a work score of 0. But 3 correct lines, 1 incorrect line, and 2 relatively correct lines (a typical scenario for making one mistake) works out to $3*1 + 1*\\left(-1\\right) + 2*0.5 = 3$, which we then divide by the total number of relevant lines ($6$) to come up with a normalized work score of $0.5$.  
+You can see that 5 correct and 5 incorrect lines cancel each other out for a work score of 0. But 3 correct lines, 1 incorrect line, and 2 relatively correct lines (a typical scenario for making one mistake) works out to $ 3*1 + 1*\\left(-1\\right) + 2*0.5 = 3 $, which we then divide by the total number of relevant lines ($6$) to come up with a normalized work score of $0.5$.  
   
 The "answer score" is computed by scoring $1$ for each correct answer in a problem (note: There are no problems with multiple answers in Solution Showdown 1), and then combining the individual scores according to the method (average or sum) in the rubric.  
   
