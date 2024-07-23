@@ -33,17 +33,17 @@ In the unlikely event that two competitors are tied in score, bonus points (poin
 
 Competitors agree to be bound by the official Moment of Math rules of scoring, which can be viewed here: https://github.com/together-science/tm-wiki/wiki/Moment-of-Math#scoring. Rules may be updated at any time before the competition without further notice. 
 
-## Awards
+# Awards
 Prizes will be awarded to each member of the top-finishing team, in addition to the three top-scoring individuals not part of this team.   
 
-## Miscellaneous
+# Miscellaneous
 For any technical issues with problems, issues with competition integrity, or anything else that may arise before or during the competition, please message the organizers on Zoom or join the live Discord discussion. Decisions made by the organizer team regarding competition arbitration are final.  
 
 In order to uphold the competition’s integrity, students are not permitted to use external resources (notes, calculators, websites) aside from whiteboards/scratch paper and the functionality available within the MoM platform, use loopholes in the platform to score points a human judge would not award, or attempt to cheat in any way. All submissions are subject to review by together.science before scoring is made final. If there is any compelling reason to believe that a student gained an unfair advantage, their team’s results may be disqualified. 
 
 Moment of Math and together.math are evolving platforms. Should competitors or judges encounter technical difficulties during the competition, organizers will do their best to resolve these promptly, and judges will decide any scoring problems to the best of their abilities. Remember that judges' decisions are final.  
 
-## Legalese
+# Legalese
 1. Release of All Claims: In consideration for Participant’s voluntary participation in the Programs, Participant (or the
 Parent/Guardian of a Participant under 18 years of age for and on behalf of the Participant and the Parent/Guardian)
 assumes all risk of such participation and hereby releases TOGETHER.SCIENCE INC. and its directors, officers, employees, other participants,
