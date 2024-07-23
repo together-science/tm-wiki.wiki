@@ -10,4 +10,5 @@
 * [Limitations and known significant bugs](Limitations-and-known-significant-bugs)
 * [Submissions](Submissions)
 * [Misc](Miscellaneous)
+* [Solution Showdown 1 - Rules]()
 
