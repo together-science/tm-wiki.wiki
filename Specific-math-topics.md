@@ -3,7 +3,7 @@ A lot of math can be written together.math, and a lot of it verified. But you ne
 ## Calculus
 
 * Type "d." to create a "differential d" that goes before your differential variables. If you simply type "dx", together.math will not recognize that you meant a differential. 
-* Type "diff." to create a differential operator like $\frac{d}{dx}$. You can also create a fraction and then fill in the numerator and denominator with "d." and "d.x" (x as an example here), but you will find that using "diff." is easier.
+* Type "diff." to create a differential operator like $\frac{d}{dx}$. You can also create a fraction and then fill in the numerator and denominator with "d." and "d.x" (x as an example here), but you will find that using "diff." is easier. Use "diff/" to place the operand into the numerator of the fraction instead of behind the operator.
 * Type "int." to create an indefinite integral. The term that you integrate must end in a differential variable (e.g. type "d.x")
 * Type "defint." to create a definite integral. Specify the bounds in the placeholders. The term that you integrate must end in a differential variable (e.g. type "d.x")
 * Type "bounds." to create an expression "in the bounds of" (typically containing a stem function of your integral). Specify the bounds in the placeholders
